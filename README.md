@@ -1,7 +1,7 @@
 # Hi there 👋
 
 - 🙋🏻‍♀️ Pronouns: she/her, ela/dela
-- 🧑‍💻 current position: Data Scientist at [ NIC.br](https://nic.br/)
+- 🧑‍💻 current position: Data Scientist at Bradesco
 - 🏠 websites: [LinkedIn](https://www.linkedin.com/in/cristiane-millan)
 - 📧 e-mail: millan.cristiane@gmail.com
 - 🗣️: 🇧🇷, 🇺🇸, 🇪🇸
